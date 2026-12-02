@@ -37,3 +37,8 @@ Note: This report presents a proposed design and analysis, not a completed imple
 - Backend: Python, FastAPI, Celery, Redis
 - Database: PostgreSQL with PostGIS, pgvector, S3-compatible object storage
 - AI and ML: OCR (Tesseract), internal LLM gateway, scikit-learn, XGBoost
+- Security and Compliance: OAuth 2.0 / OIDC, JWT, RBAC, TLS, DPDP Act 2023 alignment
+
+## Report File
+
+The full project report is available in `Final year project report!.pdf` in this repository.
