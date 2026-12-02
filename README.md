@@ -13,3 +13,7 @@ Project Report for B.Tech Computer Science and Engineering.
   - Rajneesh Verma (Roll Number: 202310101110106)
   - Ashutosh Pandey (Roll Number: 202310101110069)
 - Submitted To: Dr. Yusuf Parvej
+
+## Overview
+
+ATLAS is a proposed mobile-first decision-support platform for land acquisition and underwriting. It uses a multi-agent architecture where an orchestrator coordinates specialized agents for discovery, document verification, underwriting, risk assessment, and reporting.
