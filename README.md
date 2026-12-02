@@ -21,3 +21,7 @@ ATLAS is a proposed mobile-first decision-support platform for land acquisition 
 Language models handle document understanding, task planning, and explanation, while geospatial analysis, valuation, and financial modeling run on deterministic engines. Human-in-the-loop controls ensure final decisions stay with accountable reviewers.
 
 Note: This report presents a proposed design and analysis, not a completed implementation or experimental results.
+
+## Core Components
+
+- Discovery and Screening: Collects land leads, detects duplicates, and applies screening rules.
