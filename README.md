@@ -25,3 +25,5 @@ Note: This report presents a proposed design and analysis, not a completed imple
 ## Core Components
 
 - Discovery and Screening: Collects land leads, detects duplicates, and applies screening rules.
+- Document Verification: Uses OCR and structured extraction to cross-check sale deeds, revenue records, mutation entries, and encumbrance certificates.
+- Geospatial Analysis: Normalizes parcel boundaries (WGS 84 / UTM) and checks zoning, access, proximity, and hazard overlaps.
