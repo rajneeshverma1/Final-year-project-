@@ -30,3 +30,10 @@ Note: This report presents a proposed design and analysis, not a completed imple
 - Valuation and Feasibility: Combines sales comparison, residual land value, and ML estimates with NPV/IRR cash-flow analysis.
 - Risk Scoring: Computes a weighted risk score with hard-stop escalation rules.
 - Mobile Decision App: Role-based workflows (Land Analyst, Acquisition Manager, Legal Reviewer, Administrator) for field capture and approvals.
+
+## Proposed Tech Stack
+
+- Mobile: Flutter (Dart), MapLibre
+- Backend: Python, FastAPI, Celery, Redis
+- Database: PostgreSQL with PostGIS, pgvector, S3-compatible object storage
+- AI and ML: OCR (Tesseract), internal LLM gateway, scikit-learn, XGBoost
