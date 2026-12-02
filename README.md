@@ -17,3 +17,5 @@ Project Report for B.Tech Computer Science and Engineering.
 ## Overview
 
 ATLAS is a proposed mobile-first decision-support platform for land acquisition and underwriting. It uses a multi-agent architecture where an orchestrator coordinates specialized agents for discovery, document verification, underwriting, risk assessment, and reporting.
+
+Language models handle document understanding, task planning, and explanation, while geospatial analysis, valuation, and financial modeling run on deterministic engines. Human-in-the-loop controls ensure final decisions stay with accountable reviewers.
